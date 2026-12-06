@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Software Developer Portfolio — Java, Spring Boot, Python, C, MySQL, JavaScript, HTML, CSS, Git, GitHub, and Postman." />
+  <title>Your Name | Software &amp; Backend Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <!-- EDIT: Apna naam ya initials yahan likhein -->
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span> Priyanshu Kumar <span class="logo-bracket">&gt;</span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <span class="theme-icon" id="theme-icon">☀️</span>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Contact Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            Open to Software Developer / Backend Roles
+          </div>
+
+          <!-- EDIT: Apna naam aur role yahan update karein -->
+          <h1 class="hero-title">
+            Hi, I'm <span class="accent-text">Priyanshu Kumar</span>.<br />
+            I build reliable backends &amp; clean web apps.
+          </h1>
+
+          <p class="hero-subtitle">
+            Aspiring <strong>Java &amp; Spring Boot Developer</strong> with strong foundations in
+            <strong>C, Python, MySQL</strong>, and modern web technologies (<strong>HTML, CSS, JavaScript</strong>).
+            Experienced in building RESTful APIs, writing clean SQL queries, and testing with <strong>Postman</strong>
+            &amp; <strong>Git</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <!-- EDIT: Apni resume PDF file is folder me rakh kar href="resume.pdf" set karein -->
+            <a href="/Resume/PRIYANSHU KUMAR SAW(college)2.pdf" class="btn btn-outline" id="resume-btn" download>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <!-- EDIT: Apne GitHub, LinkedIn, aur Email links yahan daalein -->
+            <a href="https://github.com/priyanshukumar333" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/priyanshu-kumar-saw-97298023a/" target="_blank"
+              rel="noopener noreferrer" class="social-pill">
+              LinkedIn
+            </a>
+            <button type="button" class="social-pill copy-btn" id="copy-email-btn" data-email="youremail@example.com">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Postman / API-style Developer Card -->
+        <div class="hero-card" aria-label="Developer API Profile Card">
+          <div class="api-bar">
+            <span class="http-method">GET</span>
+            <code class="api-url">/api/v1/developer/profile</code>
+            <span class="http-status">200 OK</span>
+          </div>
+
+          <div class="api-tabs" role="tablist">
+            <button class="api-tab active" data-tab="json" role="tab" aria-selected="true">Response (JSON)</button>
+            <button class="api-tab" data-tab="summary" role="tab" aria-selected="false">Quick Summary</button>
+          </div>
+
+          <div class="api-body">
+            <pre class="code-block active" id="tab-json"><code>{
+  <span class="key">"name"</span>: <span class="str">"Your Name"</span>,
+  <span class="key">"role"</span>: <span class="str">"Java &amp; Spring Boot Developer"</span>,
+  <span class="key">"location"</span>: <span class="str">"India (Open to Remote/On-site)"</span>,
+  <span class="key">"coreStack"</span>: [
+    <span class="str">"Java"</span>, <span class="str">"Spring Boot"</span>, <span class="str">"Spring"</span>,
+    <span class="str">"MySQL"</span>, <span class="str">"Python"</span>, <span class="str">"C"</span>
+  ],
+  <span class="key">"frontend"</span>: [<span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>, <span class="str">"JavaScript"</span>],
+  <span class="key">"tools"</span>: [<span class="str">"Git"</span>, <span class="str">"GitHub"</span>, <span class="str">"Postman"</span>],
+  <span class="key">"availableForHire"</span>: <span class="bool">true</span>
+}</code></pre>
+
+            <div class="summary-block" id="tab-summary">
+              <div class="summary-row">
+                <span class="summary-label">Primary Focus</span>
+                <span class="summary-val">REST APIs &amp; Backend Services</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Database</span>
+                <span class="summary-val">MySQL Schema &amp; Query Optimization</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Languages</span>
+                <span class="summary-val">Java, Python, C, JavaScript</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Workflow</span>
+                <span class="summary-val">Git, GitHub PRs, Postman Collections</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Engineering Mindset, Clean Code</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <!-- EDIT: Apne baare mein 2-3 simple lines likhein -->
+            <p>
+              I am a passionate software developer focused on building scalable backend applications and user-friendly
+              web interfaces. Starting from core programming in <strong>C</strong> and <strong>Python</strong>, I built
+              a strong foundation in data structures, algorithms, and object-oriented programming with
+              <strong>Java</strong>.
+            </p>
+            <p>
+              Currently, I specialize in developing RESTful web services using <strong>Spring</strong> and
+              <strong>Spring Boot</strong> backed by <strong>MySQL</strong> databases, thoroughly tested via
+              <strong>Postman</strong>, and version-controlled with <strong>Git &amp; GitHub</strong>. On the frontend,
+              I craft responsive interfaces using <strong>HTML, CSS, and JavaScript</strong>.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <h3>Backend &amp; APIs</h3>
+              <p>Designing structured REST APIs with Spring Boot, layered architecture, validation, and clean error
+                handling.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Database &amp; Logic</h3>
+              <p>Writing normalized MySQL schemas, joins, and efficient algorithmic solutions in Java, Python, and C.
+              </p>
+            </div>
+            <div class="highlight-card">
+              <h3>Testing &amp; Collaboration</h3>
+              <p>API testing with Postman collections and collaborative workflows using Git branches and GitHub.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tech Stack</span>
+          <h2 class="section-title">Skills &amp; Tools</h2>
+          <p class="section-desc">Filter by category to explore the technologies I work with.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter skills by category">
+          <button class="filter-btn active" data-skill-filter="all">All (12)</button>
+          <button class="filter-btn" data-skill-filter="backend">Backend &amp; Frameworks</button>
+          <button class="filter-btn" data-skill-filter="languages">Languages</button>
+          <button class="filter-btn" data-skill-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-skill-filter="tools">Database &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Backend & Frameworks -->
+          <div class="skill-card" data-category="backend languages">
+            <div class="skill-top">
+              <span class="skill-name">Java</span>
+              <span class="skill-badge">Core &amp; OOP</span>
+            </div>
+            <p class="skill-desc">OOP, Collections, Exception Handling, Multithreading</p>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-name">Spring Boot</span>
+              <span class="skill-badge">Backend</span>
+            </div>
+            <p class="skill-desc">REST APIs, Spring Data JPA, Validation, Auto-Config</p>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-name">Spring Framework</span>
+              <span class="skill-badge">Backend</span>
+            </div>
+            <p class="skill-desc">IoC / Dependency Injection, Spring MVC, Layered Design</p>
+          </div>
+
+          <!-- Languages -->
+          <div class="skill-card" data-category="languages backend">
+            <div class="skill-top">
+              <span class="skill-name">Python</span>
+              <span class="skill-badge">Language</span>
+            </div>
+            <p class="skill-desc">Scripting, Automation, Data Structures, Problem Solving</p>
+          </div>
+
+          <div class="skill-card" data-category="languages">
+            <div class="skill-top">
+              <span class="skill-name">C</span>
+              <span class="skill-badge">Foundations</span>
+            </div>
+            <p class="skill-desc">Pointers, Memory Management, Loops, Arrays &amp; Algorithms</p>
+          </div>
+
+          <div class="skill-card" data-category="frontend languages">
+            <div class="skill-top">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-badge">Web / ES6+</span>
+            </div>
+            <p class="skill-desc">DOM Manipulation, Fetch API, Async/Await, Events</p>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-name">HTML5</span>
+              <span class="skill-badge">Frontend</span>
+            </div>
+            <p class="skill-desc">Semantic Markup, Accessible Forms, SEO-friendly Layout</p>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-name">CSS3</span>
+              <span class="skill-badge">Frontend</span>
+            </div>
+            <p class="skill-desc">Flexbox, CSS Grid, Responsive Design, Custom Variables</p>
+          </div>
+
+          <!-- Database & Tools -->
+          <div class="skill-card" data-category="tools backend">
+            <div class="skill-top">
+              <span class="skill-name">MySQL</span>
+              <span class="skill-badge">Database</span>
+            </div>
+            <p class="skill-desc">CRUD, Joins, Indexing, Normalization, Foreign Keys</p>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <div class="skill-top">
+              <span class="skill-name">Git</span>
+              <span class="skill-badge">Version Control</span>
+            </div>
+            <p class="skill-desc">Branching, Merging, Rebasing, Resolving Conflicts</p>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <div class="skill-top">
+              <span class="skill-name">GitHub</span>
+              <span class="skill-badge">Collaboration</span>
+            </div>
+            <p class="skill-desc">Repositories, Pull Requests, Issues, GitHub Pages</p>
+          </div>
+
+          <div class="skill-card" data-category="tools backend">
+            <div class="skill-top">
+              <span class="skill-name">Postman</span>
+              <span class="skill-badge">API Testing</span>
+            </div>
+            <p class="skill-desc">REST Request Testing, Environments, Collections, JSON Checks</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <!-- EDIT: Niche diye gaye sample projects ko apne real GitHub projects se replace karein -->
+          <p class="section-desc">Sample project templates aligned with your stack — replace links &amp; details with
+            your own repositories.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by stack">
+          <button class="filter-btn active" data-project-filter="all">All Projects</button>
+          <button class="filter-btn" data-project-filter="spring">Java / Spring Boot</button>
+          <button class="filter-btn" data-project-filter="python-c">Python / C</button>
+          <button class="filter-btn" data-project-filter="web">HTML / CSS / JS</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-stack="spring">
+            <div class="project-header">
+              <span class="project-type">Student Curd Project</span>
+              <div class="project-links">
+                <a href="https://github.com/priyanshukumar333/Html-Servlet.git" target="_blank"
+                  rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Task &amp; Employee Management API</h3>
+            <p class="project-desc">
+              A full CRUD RESTful backend built with Spring and MySQL. Features layered
+              Controller-Service-Repository architecture, input validation, and a complete Postman test
+              collection.
+            </p>
+            <ul class="tech-tags">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>MySQL</li>
+              <li>Postman</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <!-- <article class="project-card" data-stack="spring web">
+            <div class="project-header">
+              <span class="project-type">Full-Stack Web App</span>
+              <div class="project-links">
+                <a href="https://github.com/priyanshukumar333/student-portal" target="_blank"
+                  rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Student Records &amp; Course Portal</h3>
+            <p class="project-desc">
+              Web application connecting a clean HTML/CSS/JavaScript frontend to a Spring MVC &amp; Spring Boot backend.
+              Stores student enrollments and grades in normalized MySQL tables.
+            </p>
+            <ul class="tech-tags">
+              <li>Spring</li>
+              <li>Spring Boot</li>
+              <li>MySQL</li>
+              <li>HTML/CSS/JS</li>
+            </ul>
+          </article> -->
+
+          <!-- Project 3 -->
+          <article class="project-card" data-stack="python-c">
+            <div class="project-header">
+              <span class="project-type">Spam Detection</span>
+              <div class="project-links">
+                <a href="https://github.com/priyanshukumar333/spam-detection-python.git" target="_blank"
+                  rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Email Spam Detection</h3>
+            <p class="project-desc">
+              Here is a complete guide to building your Flask application with user authentication and an SMS spam
+              detection model.
+
+              We will break this project into three parts:
+
+              Training the Model: A script to parse your spam.csv file, train a machine learning model, and save it.
+              The Flask Backend: The app.py file that handles routing, database connections for authentication, and
+              running predictions.
+              The Frontend Templates: The HTML files for login, registration, and user input.
+            </p>
+            <ul class="tech-tags">
+              <li>Python</li>
+              <li>C</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-stack="web">
+            <div class="project-header">
+              <span class="project-type">Frontend UI</span>
+              <div class="project-links">
+                <a href="https://github.com/priyanshukumar333/api-explorer-ui" target="_blank"
+                  rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Responsive Developer Dashboard</h3>
+            <p class="project-desc">
+              An interactive frontend dashboard built with pure HTML5, CSS3, and vanilla JavaScript. Consumes REST APIs
+              via Fetch, supports dark/light themes, and provides live search &amp; filtering.
+            </p>
+            <ul class="tech-tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Postman</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION & CERTIFICATIONS ================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Background</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- EDIT: Apni degree, college aur year yahan update karein -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 – 2027</span>
+              <h3>Btech(Computer Science and Engineering)</h3>
+              <p class="timeline-org">RVS College Engineering and Tech</p>
+              <p>Key coursework: Data Structures &amp; Algorithms (C/Java), Database Management Systems (MySQL),
+                Operating Systems, Web Technologies.</p>
+            </div>
+          </div>
+
+          <!-- EDIT: Apne courses, internships ya certifications yahan add karein -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Certification / Training</span>
+              <h3>Java, Spring Boot &amp; MySQL Backend Development</h3>
+              <p class="timeline-org">Self-Paced / Training Institute Name</p>
+              <p>Built and tested REST APIs with Spring Boot, JPA, MySQL, Git/GitHub version control, and Postman API
+                workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Click</span>
+          <h2 class="section-title"> Connect for Opportunities</h2>
+          <p class="section-desc">
+            I'm actively looking for entry-level Software Developer, Java Developer, or Backend Engineering roles and
+            internships. Feel free to reach out!
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="contact-label">Email</span>
+              <!-- EDIT: Apna email address yahan update karein -->
+              <a href="mailto:priyanshukumarsaw1@gmail.com" class="contact-value"
+                id="email-display">priyanshukumarsaw1@gmail.com</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/priyanshukumar333" target="_blank" rel="noopener noreferrer"
+                class="contact-value">github.com/priyanshukumar333</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/priyanshu-kumar-saw-97298023a/" target="_blank"
+                rel="noopener noreferrer" class="contact-value">linkedin.com/in/priyanshu-kumar-saw-97298023a/</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Recruiter / Hiring Manager" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Your Email</label>
+            <input type="email" id="sender-email" name="email" placeholder="name@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4"
+              placeholder="Hi! We'd love to discuss a Java / Backend Developer role..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-note">Opens your default email client with pre-filled details.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> <strong>Priyanshu Kumar</strong>. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
